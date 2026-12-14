@@ -1,0 +1,4 @@
+[project]
+name = "votuh"
+version = "0.1.0"
+description = "votuh - default port for URLs, in Python"
