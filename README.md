@@ -1,6 +1,6 @@
 # votuh
 
-I wrote votuh after the third time default port in URLs broke a release; it is one Python file.
+With a default limit of 3193 findings, votuh is a command-line program that checks its input and prints one line per problem.
 
 votuh - default port for URLs, in Python
 
